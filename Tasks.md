@@ -1,4 +1,4 @@
 * Convert polygon to xml.  
-* Convert xml to polygon? Probably unnecessary.  
+* Random point generator.  
 * Design the fitness function.  
 * Random mutation generator.  
